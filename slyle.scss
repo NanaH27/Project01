@@ -1,74 +1,75 @@
- /* FONTS */
- /* Satoshi */
- @font-face {
-    font-family: 'Satoshi';
-    font-style: normal;
-    font-weight: 400;
-    src: url('fonts/satoshi-webfont/Satoshi-Regular.woff') format('woff');
-    }
+/* FONTS */
+/* Satoshi */
+@font-face {
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 400;
+src: url('fonts/satoshi-webfont/Satoshi-Regular.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: italic;
-    font-weight: 400;
-    src: url('fonts/satoshi-webfont/Satoshi-Italic.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: italic;
+font-weight: 400;
+src: url('fonts/satoshi-webfont/Satoshi-Italic.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: normal;
-    font-weight: 300;
-    src: url('fonts/satoshi-webfont/Satoshi-Light.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 300;
+src: url('fonts/satoshi-webfont/Satoshi-Light.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: italic;
-    font-weight: 300;
-    src: url('fonts/satoshi-webfont/Satoshi-LightItalic.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: italic;
+font-weight: 300;
+src: url('fonts/satoshi-webfont/Satoshi-LightItalic.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: normal;
-    font-weight: 500;
-    src: url('fonts/satoshi-webfont/Satoshi-Medium.woff') format('woff');
-    } 
+@font-face {
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+src: url('fonts/satoshi-webfont/Satoshi-Medium.woff') format('woff');
+} 
 
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: italic;
-    font-weight: 500;
-    src: url('fonts/satoshi-webfont/Satoshi-MediumItalic.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: italic;
+font-weight: 500;
+src: url('fonts/satoshi-webfont/Satoshi-MediumItalic.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: normal;
-    font-weight: 700;
-    src: url('fonts/satoshi-webfont/Satoshi-Bold.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 700;
+src: url('fonts/satoshi-webfont/Satoshi-Bold.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: italic;
-    font-weight: 700;
-    src: url('fonts/satoshi-webfont/Satoshi-BoldItalic.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: italic;
+font-weight: 700;
+src: url('fonts/satoshi-webfont/Satoshi-BoldItalic.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: normal;
-    font-weight: 800;
-    src: url('fonts/satoshi-webfont/Satoshi-Black.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 800;
+src: url('fonts/satoshi-webfont/Satoshi-Black.woff') format('woff');
+}
     
-    @font-face {
-    font-family: 'Satoshi';
-    font-style: italic;
-    font-weight: 800;
-    src: url('fonts/satoshi-webfont/Satoshi-BlackItalic.woff') format('woff');
-    }
+@font-face {
+font-family: 'Satoshi';
+font-style: italic;
+font-weight: 800;
+src: url('fonts/satoshi-webfont/Satoshi-BlackItalic.woff') format('woff');
+}
+
 /* ===================================================================== */
 /* Bricolage Grotesque */
 /* bricolage-grotesque-200 - latin */
@@ -128,4 +129,27 @@
   src: url('fonts/bricolage-grotesque/bricolage-grotesque-v9-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
+
+/* ========== Global classes =========== */
+.flex { display: flex; }
+
+.direction-row { display: flex; flex-direction: row; }
+
+.direction-column { display: flex; flex-direction: column; }
+
+.align-center { display: flex; align-items: center; }
+
+.align-end { display: flex; align-items: end; }
+
+.space-between { display: flex; justify-content: space-between; }
+
+.justify-center { display: flex; justify-content: center; }
+
 /* ===================================================================== */
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-image: url(img/bg.jpg);
+}
